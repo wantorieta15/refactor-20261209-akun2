@@ -8,7 +8,8 @@ import os
 
 ENTRY = (
     "refactor: renamed one variable, touched 214 files, "
-    "moved 9,412 lines, broke 0 tests I ran. LGTM, ship it."
+    "moved 9,412 lines, broke 0 tests I ran. "
+    "self-reviewed, self-approved. ship it."
 )
 
 
